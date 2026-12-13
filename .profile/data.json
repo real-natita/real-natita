@@ -1,6 +1,6 @@
 {
- "key": "b18d2235",
- "stars": 0,
+ "key": "ad0f30d5",
+ "stars": 1,
  "contributions": 27,
  "repos": 9,
  "followers": 0,
@@ -122,7 +122,7 @@
    "url": "https://github.com/real-natita/fakelock",
    "text": "CatCrypt — полноэкранный пранк-локер на Python/tkinter. Без шифрования, без сети, выход по Ctrl+Q",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": "Python",
    "topics": [
     "prank",
